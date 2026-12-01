@@ -1,8 +1,8 @@
 # AdTripwire exposure trend
 
-Generated 2026-11-30 14:49 UTC from 242 run(s) in `~/exposure/remote/rigs`.
+Generated 2026-12-01 14:41 UTC from 251 run(s) in `~/exposure/remote/rigs`.
 
-Period: 2026-11-02 – 2026-11-30 (29 day(s)).
+Period: 2026-11-02 – 2026-12-01 (30 day(s)).
 
 ## Signals that matter
 
@@ -71,12 +71,14 @@ Period: 2026-11-02 – 2026-11-30 (29 day(s)).
 | 2026-11-28 | chromium / Pixel 5 | lenta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
 | 2026-11-29 | chromium / Pixel 5 | lenta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
 | 2026-11-29 | chromium / Pixel 5 | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious (repeat contact in the same run) | events.myweb3id.io |
+| 2026-12-01 | chromium / Pixel 5 | lenta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
+| 2026-12-01 | chromium / Pixel 5 | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious (repeat contact in the same run) | events.myweb3id.io |
 
 ## Documented hosts seen
 
 | Host | First seen | Last seen | Days | Variants | Sites |
 |---|---|---|---:|---|---|
-| events.myweb3id.io | 2026-11-02 | 2026-11-29 | 24 | chromium, chromium / Pixel 5, chromium / yandex-ad-sites | ria.ru, lenta.ru, www.gazeta.ru |
+| events.myweb3id.io | 2026-11-02 | 2026-12-01 | 25 | chromium, chromium / Pixel 5, chromium / yandex-ad-sites | ria.ru, lenta.ru, www.gazeta.ru |
 | tracookiepixel.xyz | 2026-11-02 | 2026-11-04 | 2 | chromium / Pixel 5, chromium | www.goal.com, www.independent.co.uk |
 
 ## How requests to documented hosts ended
@@ -136,6 +138,8 @@ Period: 2026-11-02 – 2026-11-30 (29 day(s)).
 | 2026-11-28 | chromium / Pixel 5 | lenta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
 | 2026-11-29 | chromium / Pixel 5 | lenta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
 | 2026-11-29 | chromium / Pixel 5 | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
+| 2026-12-01 | chromium / Pixel 5 | lenta.ru | events.myweb3id.io | 2 request(s): failed: net::ERR_NAME_NOT_RESOLVED x2 |
+| 2026-12-01 | chromium / Pixel 5 | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
 
 ## Runs
 
@@ -383,6 +387,15 @@ Period: 2026-11-02 – 2026-11-30 (29 day(s)).
 | 2026-11-30 | chromium / Pixel 5 / norway | 24/24 | 1 | 12422 | 32 | 0 | 0 | 0 | 0 | 47 |
 | 2026-11-30 | firefox | 50/50 | 2 | 37843 | 46 | 0 | 0 | 11 | 34 | 551 |
 | 2026-11-30 | firefox / norway-sector | 15/15 | 0 | 4653 | 18 | 0 | 0 | 3 | 3 | 67 |
+| 2026-12-01 | chromium | 50/50 | 0 | 22710 | 31 | 0 | 0 | 0 | 0 | 63 |
+| 2026-12-01 | chromium / iPhone 15 | 50/50 | 0 | 30268 | 36 | 0 | 0 | 0 | 0 | 101 |
+| 2026-12-01 | chromium / mena-africa | 25/25 | 0 | 4127 | 1 | 0 | 0 | 0 | 0 | 47 |
+| 2026-12-01 | chromium / norway | 24/24 | 0 | 11437 | 30 | 0 | 0 | 0 | 0 | 53 |
+| 2026-12-01 | chromium / Pixel 5 | 50/50 | 0 | 35873 | 37 | 0 | 0 | 1 | 1 | 307 |
+| 2026-12-01 | chromium / Pixel 5 / mena-africa | 25/25 | 0 | 6916 | 23 | 0 | 0 | 0 | 0 | 67 |
+| 2026-12-01 | chromium / Pixel 5 / norway | 24/24 | 0 | 12433 | 34 | 0 | 0 | 0 | 0 | 60 |
+| 2026-12-01 | firefox | 50/50 | 0 | 40909 | 47 | 0 | 0 | 11 | 31 | 513 |
+| 2026-12-01 | firefox / norway-sector | 15/15 | 2 | 4638 | 18 | 0 | 0 | 3 | 3 | 84 |
 
 ## Reading this
 
