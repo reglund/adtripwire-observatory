@@ -1,8 +1,8 @@
 # AdTripwire exposure trend
 
-Generated 2026-12-05 14:39 UTC from 287 run(s) in `~/exposure/remote/rigs`.
+Generated 2026-12-06 14:43 UTC from 296 run(s) in `~/exposure/remote/rigs`.
 
-Period: 2026-11-02 – 2026-12-05 (34 day(s)).
+Period: 2026-11-02 – 2026-12-06 (35 day(s)).
 
 ## Signals that matter
 
@@ -79,12 +79,14 @@ Period: 2026-11-02 – 2026-12-05 (34 day(s)).
 | 2026-12-04 | chromium / Pixel 5 | ria.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
 | 2026-12-04 | chromium / Pixel 5 | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious (repeat contact in the same run) | events.myweb3id.io |
 | 2026-12-05 | chromium | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
+| 2026-12-06 | chromium | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
+| 2026-12-06 | chromium / Pixel 5 | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
 
 ## Documented hosts seen
 
 | Host | First seen | Last seen | Days | Variants | Sites |
 |---|---|---|---:|---|---|
-| events.myweb3id.io | 2026-11-02 | 2026-12-05 | 28 | chromium, chromium / Pixel 5, chromium / yandex-ad-sites | ria.ru, lenta.ru, www.gazeta.ru |
+| events.myweb3id.io | 2026-11-02 | 2026-12-06 | 29 | chromium, chromium / Pixel 5, chromium / yandex-ad-sites | ria.ru, lenta.ru, www.gazeta.ru |
 | tracookiepixel.xyz | 2026-11-02 | 2026-11-04 | 2 | chromium / Pixel 5, chromium | www.goal.com, www.independent.co.uk |
 
 ## How requests to documented hosts ended
@@ -152,6 +154,8 @@ Period: 2026-11-02 – 2026-12-05 (34 day(s)).
 | 2026-12-04 | chromium / Pixel 5 | ria.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
 | 2026-12-04 | chromium / Pixel 5 | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
 | 2026-12-05 | chromium | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
+| 2026-12-06 | chromium | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
+| 2026-12-06 | chromium / Pixel 5 | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
 
 ## Runs
 
@@ -444,6 +448,15 @@ Period: 2026-11-02 – 2026-12-05 (34 day(s)).
 | 2026-12-05 | chromium / Pixel 5 / norway | 24/24 | 0 | 12849 | 33 | 0 | 0 | 0 | 0 | 64 |
 | 2026-12-05 | firefox | 50/50 | 1 | 37275 | 42 | 0 | 0 | 12 | 33 | 458 |
 | 2026-12-05 | firefox / norway-sector | 15/15 | 0 | 4987 | 16 | 0 | 0 | 3 | 3 | 94 |
+| 2026-12-06 | chromium | 50/50 | 0 | 22089 | 26 | 0 | 0 | 1 | 1 | 81 |
+| 2026-12-06 | chromium / iPhone 15 | 50/50 | 0 | 27629 | 34 | 0 | 0 | 0 | 0 | 96 |
+| 2026-12-06 | chromium / mena-africa | 25/25 | 0 | 4967 | 1 | 0 | 0 | 0 | 0 | 59 |
+| 2026-12-06 | chromium / norway | 24/24 | 0 | 11364 | 32 | 0 | 0 | 0 | 0 | 53 |
+| 2026-12-06 | chromium / Pixel 5 | 50/50 | 0 | 32686 | 38 | 0 | 0 | 1 | 1 | 310 |
+| 2026-12-06 | chromium / Pixel 5 / mena-africa | 25/25 | 0 | 8069 | 26 | 0 | 0 | 0 | 0 | 83 |
+| 2026-12-06 | chromium / Pixel 5 / norway | 24/24 | 0 | 12542 | 33 | 0 | 0 | 0 | 0 | 61 |
+| 2026-12-06 | firefox | 50/50 | 0 | 37203 | 46 | 0 | 0 | 10 | 32 | 465 |
+| 2026-12-06 | firefox / norway-sector | 15/15 | 1 | 4689 | 16 | 0 | 0 | 3 | 3 | 59 |
 
 ## Reading this
 
