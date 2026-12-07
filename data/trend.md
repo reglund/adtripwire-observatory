@@ -1,8 +1,8 @@
 # AdTripwire exposure trend
 
-Generated 2026-12-06 14:43 UTC from 296 run(s) in `~/exposure/remote/rigs`.
+Generated 2026-12-07 14:16 UTC from 305 run(s) in `~/exposure/remote/rigs`.
 
-Period: 2026-11-02 – 2026-12-06 (35 day(s)).
+Period: 2026-11-02 – 2026-12-07 (36 day(s)).
 
 ## Signals that matter
 
@@ -81,12 +81,13 @@ Period: 2026-11-02 – 2026-12-06 (35 day(s)).
 | 2026-12-05 | chromium | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
 | 2026-12-06 | chromium | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
 | 2026-12-06 | chromium / Pixel 5 | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
+| 2026-12-07 | chromium / Pixel 5 | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
 
 ## Documented hosts seen
 
 | Host | First seen | Last seen | Days | Variants | Sites |
 |---|---|---|---:|---|---|
-| events.myweb3id.io | 2026-11-02 | 2026-12-06 | 29 | chromium, chromium / Pixel 5, chromium / yandex-ad-sites | ria.ru, lenta.ru, www.gazeta.ru |
+| events.myweb3id.io | 2026-11-02 | 2026-12-07 | 30 | chromium, chromium / Pixel 5, chromium / yandex-ad-sites | ria.ru, lenta.ru, www.gazeta.ru |
 | tracookiepixel.xyz | 2026-11-02 | 2026-11-04 | 2 | chromium / Pixel 5, chromium | www.goal.com, www.independent.co.uk |
 
 ## How requests to documented hosts ended
@@ -156,6 +157,7 @@ Period: 2026-11-02 – 2026-12-06 (35 day(s)).
 | 2026-12-05 | chromium | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
 | 2026-12-06 | chromium | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
 | 2026-12-06 | chromium / Pixel 5 | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
+| 2026-12-07 | chromium / Pixel 5 | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
 
 ## Runs
 
@@ -457,6 +459,15 @@ Period: 2026-11-02 – 2026-12-06 (35 day(s)).
 | 2026-12-06 | chromium / Pixel 5 / norway | 24/24 | 0 | 12542 | 33 | 0 | 0 | 0 | 0 | 61 |
 | 2026-12-06 | firefox | 50/50 | 0 | 37203 | 46 | 0 | 0 | 10 | 32 | 465 |
 | 2026-12-06 | firefox / norway-sector | 15/15 | 1 | 4689 | 16 | 0 | 0 | 3 | 3 | 59 |
+| 2026-12-07 | chromium | 50/50 | 2 | 23386 | 31 | 0 | 0 | 0 | 0 | 76 |
+| 2026-12-07 | chromium / iPhone 15 | 50/50 | 4 | 27911 | 37 | 0 | 0 | 0 | 0 | 82 |
+| 2026-12-07 | chromium / mena-africa | 25/25 | 0 | 4857 | 1 | 0 | 0 | 0 | 0 | 58 |
+| 2026-12-07 | chromium / norway | 24/24 | 0 | 11568 | 31 | 0 | 0 | 0 | 0 | 59 |
+| 2026-12-07 | chromium / Pixel 5 | 50/50 | 3 | 34205 | 38 | 0 | 0 | 1 | 1 | 250 |
+| 2026-12-07 | chromium / Pixel 5 / mena-africa | 25/25 | 0 | 8654 | 24 | 0 | 0 | 0 | 0 | 84 |
+| 2026-12-07 | chromium / Pixel 5 / norway | 24/24 | 0 | 12749 | 32 | 0 | 0 | 0 | 0 | 60 |
+| 2026-12-07 | firefox | 50/50 | 3 | 38153 | 45 | 0 | 0 | 10 | 29 | 469 |
+| 2026-12-07 | firefox / norway-sector | 15/15 | 2 | 5018 | 16 | 0 | 0 | 3 | 3 | 61 |
 
 ## Reading this
 
