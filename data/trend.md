@@ -1,8 +1,8 @@
 # AdTripwire exposure trend
 
-Generated 2026-12-14 15:20 UTC from 367 run(s) in `~/exposure/remote/rigs`.
+Generated 2026-12-15 14:29 UTC from 376 run(s) in `~/exposure/remote/rigs`.
 
-Period: 2026-11-02 – 2026-12-14 (43 day(s)).
+Period: 2026-11-02 – 2026-12-15 (44 day(s)).
 
 ## Signals that matter
 
@@ -536,6 +536,15 @@ Period: 2026-11-02 – 2026-12-14 (43 day(s)).
 | 2026-12-14 | chromium / Pixel 5 / norway | 24/24 | 0 | 12222 | 32 | 0 | 0 | 0 | 0 | 57 |
 | 2026-12-14 | firefox | 50/50 | 1 | 37711 | 46 | 0 | 0 | 10 | 35 | 519 |
 | 2026-12-14 | firefox / norway-sector | 15/15 | 1 | 5034 | 16 | 0 | 0 | 3 | 3 | 79 |
+| 2026-12-15 | chromium | 50/50 | 1 | 21872 | 28 | 0 | 0 | 0 | 0 | 54 |
+| 2026-12-15 | chromium / iPhone 15 | 50/50 | 1 | 26403 | 31 | 0 | 0 | 0 | 0 | 79 |
+| 2026-12-15 | chromium / mena-africa | 25/25 | 0 | 5060 | 1 | 0 | 0 | 0 | 0 | 34 |
+| 2026-12-15 | chromium / norway | 24/24 | 0 | 10424 | 30 | 0 | 0 | 0 | 0 | 46 |
+| 2026-12-15 | chromium / Pixel 5 | 50/50 | 1 | 31051 | 32 | 0 | 0 | 0 | 0 | 286 |
+| 2026-12-15 | chromium / Pixel 5 / mena-africa | 25/25 | 0 | 8388 | 26 | 0 | 0 | 0 | 0 | 73 |
+| 2026-12-15 | chromium / Pixel 5 / norway | 24/24 | 0 | 11989 | 32 | 0 | 0 | 0 | 0 | 59 |
+| 2026-12-15 | firefox | 50/50 | 1 | 36950 | 41 | 0 | 0 | 10 | 32 | 514 |
+| 2026-12-15 | firefox / norway-sector | 15/15 | 0 | 5046 | 16 | 0 | 0 | 3 | 3 | 65 |
 
 ## Reading this
 
