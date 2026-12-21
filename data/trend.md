@@ -1,8 +1,8 @@
 # AdTripwire exposure trend
 
-Generated 2026-12-20 14:59 UTC from 421 run(s) in `~/exposure/remote/rigs`.
+Generated 2026-12-21 16:22 UTC from 430 run(s) in `~/exposure/remote/rigs`.
 
-Period: 2026-11-02 – 2026-12-20 (49 day(s)).
+Period: 2026-11-02 – 2026-12-21 (50 day(s)).
 
 ## Signals that matter
 
@@ -87,12 +87,13 @@ Period: 2026-11-02 – 2026-12-20 (49 day(s)).
 | 2026-12-12 | chromium / Pixel 5 | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
 | 2026-12-18 | chromium / Pixel 5 | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
 | 2026-12-20 | chromium / Pixel 5 | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
+| 2026-12-21 | chromium | www.gazeta.ru | `known_infra.surveillance_contact` | suspicious | events.myweb3id.io |
 
 ## Documented hosts seen
 
 | Host | First seen | Last seen | Days | Variants | Sites |
 |---|---|---|---:|---|---|
-| events.myweb3id.io | 2026-11-02 | 2026-12-20 | 35 | chromium, chromium / Pixel 5, chromium / yandex-ad-sites | ria.ru, lenta.ru, www.gazeta.ru |
+| events.myweb3id.io | 2026-11-02 | 2026-12-21 | 36 | chromium, chromium / Pixel 5, chromium / yandex-ad-sites | ria.ru, lenta.ru, www.gazeta.ru |
 | tracookiepixel.xyz | 2026-11-02 | 2026-11-04 | 2 | chromium / Pixel 5, chromium | www.goal.com, www.independent.co.uk |
 
 ## How requests to documented hosts ended
@@ -168,6 +169,7 @@ Period: 2026-11-02 – 2026-12-20 (49 day(s)).
 | 2026-12-12 | chromium / Pixel 5 | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
 | 2026-12-18 | chromium / Pixel 5 | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
 | 2026-12-20 | chromium / Pixel 5 | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
+| 2026-12-21 | chromium | www.gazeta.ru | events.myweb3id.io | 1 request(s): failed: net::ERR_NAME_NOT_RESOLVED |
 
 ## Runs
 
@@ -594,6 +596,15 @@ Period: 2026-11-02 – 2026-12-20 (49 day(s)).
 | 2026-12-20 | chromium / Pixel 5 / norway | 24/24 | 0 | 11781 | 32 | 0 | 0 | 0 | 0 | 59 |
 | 2026-12-20 | firefox | 50/50 | 1 | 38310 | 47 | 0 | 0 | 11 | 36 | 514 |
 | 2026-12-20 | firefox / norway-sector | 15/15 | 0 | 5291 | 16 | 0 | 0 | 3 | 3 | 55 |
+| 2026-12-21 | chromium | 50/50 | 0 | 21161 | 28 | 0 | 0 | 1 | 1 | 80 |
+| 2026-12-21 | chromium / iPhone 15 | 50/50 | 0 | 27641 | 34 | 0 | 0 | 0 | 0 | 103 |
+| 2026-12-21 | chromium / mena-africa | 25/25 | 0 | 5524 | 1 | 0 | 0 | 0 | 0 | 35 |
+| 2026-12-21 | chromium / norway | 24/24 | 0 | 10896 | 31 | 0 | 0 | 0 | 0 | 48 |
+| 2026-12-21 | chromium / Pixel 5 | 50/50 | 0 | 35308 | 37 | 0 | 0 | 0 | 0 | 291 |
+| 2026-12-21 | chromium / Pixel 5 / mena-africa | 24/25 | 0 | 11613 | 32 | 0 | 0 | 0 | 0 | 200 |
+| 2026-12-21 | chromium / Pixel 5 / norway | 24/24 | 0 | 12207 | 32 | 0 | 0 | 0 | 0 | 66 |
+| 2026-12-21 | firefox | 50/50 | 0 | 38274 | 47 | 0 | 0 | 11 | 38 | 530 |
+| 2026-12-21 | firefox / norway-sector | 15/15 | 1 | 4992 | 16 | 0 | 0 | 3 | 3 | 79 |
 
 ## Reading this
 
